@@ -1,6 +1,6 @@
 context:
   name: hf-xet
-  version: "1.8.0"
+  version: "1.8.2"
 
 package:
   name: ${{ name|lower }}
@@ -8,10 +8,10 @@ package:
 
 source:
   url: https://github.com/huggingface/xet-core/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: a7f3a8eed6770db8d9ab7621ee2bc873d1d2740315055f3f3fd8b46aaa8617df
+  sha256: 5d1218d730f0b09007eb8472a81cb392cb587cab5b4a8abb93e7fb71c05bfe35
 
 build:
-  number: 1
+  number: 0
   script:
     - if: unix
       then:
